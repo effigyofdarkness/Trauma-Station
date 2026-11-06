@@ -1,0 +1,56 @@
+
+- type: reagent
+  id: SalicylicAcid
+  metabolisms:
+    Bloodstream:
+      effects: !Clear
+      - !type:HealthChange
+        damage:
+          Piercing: -1
+        conditions:
+        - !type:ReagentCondition
+          reagent: SalicylicAcid
+          max: 5
+        - !type:ReagentCondition
+          reagent: Puncturase
+          max: 12
+      - !type:HealthChange
+        damage:
+          Blunt: -1
+        conditions:
+        - !type:ReagentCondition
+          reagent: SalicylicAcid
+          max: 5
+        - !type:ReagentCondition
+          reagent: Bruizine
+          max: 10
+      - !type:HealthChange
+        damage:
+          Slash: -1
+        conditions:
+        - !type:ReagentCondition
+          reagent: SalicylicAcid
+          max: 5
+        - !type:ReagentCondition
+          reagent: Lacerinol
+          max: 12
+      - !type:EvenHealthChange
+        damage:
+          Brute: -2
+        conditions:
+        - !type:ReagentCondition
+          reagent: SalicylicAcid
+          max: 5
+        - !type:ReagentCondition
+          reagent: Bicardine
+          max: 12
+      - !type:HealthChange
+        damage:
+         types:
+          Blunt: 1
+          Slash: 1
+          Piercing : 1
+        conditions:
+        - !type:ReagentCondition
+          reagent: SalicylicAcid
+          min: 5
